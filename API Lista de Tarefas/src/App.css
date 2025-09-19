@@ -1,0 +1,53 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.active-tab {
+  font-weight: bold;
+  background-color: #ddd;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+
+.todo-list {
+  margin-top: 20px;
+}
+
+.todo-item-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete-button {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.delete-button:hover svg {
+  fill: #ff4d4d;
+  transform: scale(1.1);
+}
+
